@@ -1,6 +1,7 @@
 # Installation
 ```shell
-curl -s -o ~/.local/bin/zvm https://raw.githubusercontent.com/weskoerber/zvm/main/zvm && chmod +x ~/.local/bin/zvm
+git clone https://github.com/weskoerber/zvm && \
+ln -s $(pwd)/zvm/zvm $HOME/.local/bin
 ```
 
 # Getting Started
