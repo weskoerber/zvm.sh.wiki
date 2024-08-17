@@ -1,6 +1,6 @@
-- `list`
-- `install`
-- `use`
-- `uninstall`
-- `prune`
-- `help`
+# `list`
+# `install`
+# `use`
+# `uninstall`
+# `prune`
+# `help`
