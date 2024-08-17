@@ -9,47 +9,47 @@
 | `prune` | N/A | Remove all but active Zig version |
 | `help` | `h` | Print help |
 
-## list, ls
+# list, ls
 List Zig versions. By default, lists versions from the remote index.
 
-### Options
+## Options
 | Option | Description |
 | --- | --- |
 | `-i, --installed` | List Zig versions available in the remote index |
 
-## install, i
+# install, i
 Install a new Zig version
 
-### Options
+## Options
 | Option | Description |
 | --- | --- |
 | `-e, --exact` | Attempt to install  |
 | `-s, --src` | Build and install the latest commit on the `master` branch |
 | `-u, --use` | Set version active after installing |
 
-## use
+# use
 Use an installed version
 
-### Options
+## Options
 None.
 
-## uninstall, rm
+# uninstall, rm
 Remove an installed Zig version
 
-### Options
+## Options
 | Option | Description |
 | --- | --- |
 | `-l, --use-latest` | Fallback to latest version after uninstalling  |
 | `-f, --force` | Forcefully uninstall, even if version is active |
 
-## prune
+# prune
 Uninstalls all but the current version. Useful for cleaning up old versions.
 
-### Options
+## Options
 None.
 
-## help, h
+# help, h
 Print usage information.
 
-### Options
+## Options
 None.
