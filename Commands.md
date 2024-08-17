@@ -12,15 +12,13 @@
 # list, ls
 List Zig versions. By default, lists versions from the remote index.
 
-## Options
 | Option | Description |
 | --- | --- |
 | `-i, --installed` | List Zig versions available in the remote index |
 
 # install, i
-Install a new Zig version
+Install a new Zig version.
 
-## Options
 | Option | Description |
 | --- | --- |
 | `-e, --exact` | Attempt to install  |
@@ -28,15 +26,11 @@ Install a new Zig version
 | `-u, --use` | Set version active after installing |
 
 # use
-Use an installed version
-
-## Options
-None.
+Use an installed version.
 
 # uninstall, rm
-Remove an installed Zig version
+Remove an installed Zig version.
 
-## Options
 | Option | Description |
 | --- | --- |
 | `-l, --use-latest` | Fallback to latest version after uninstalling  |
@@ -45,11 +39,5 @@ Remove an installed Zig version
 # prune
 Uninstalls all but the current version. Useful for cleaning up old versions.
 
-## Options
-None.
-
 # help, h
 Print usage information.
-
-## Options
-None.
