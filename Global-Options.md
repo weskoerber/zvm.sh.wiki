@@ -24,3 +24,12 @@ $ zvm --target x86_64-windows
 ```
 
 Note that `zvm` does this automatically now (see [#16](https://github.com/weskoerber/zvm/pull/16)).
+
+# -v
+Enables verbose output. If you're debugging `zvm`, or you're interested to see what `zvm` is doing, this is a useful option to use.
+
+# -vv
+Like `-v`, but enables even more verbosity.
+
+# --version
+Prints the version and exits.
